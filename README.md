@@ -1,4 +1,4 @@
-# franzetti-arbitration-fin
+# raya_opp_finder
 
 **Detailed client/AI/design-focused description.**
 
@@ -23,8 +23,8 @@
 
 ## Installation (for development)
 ```bash
-git clone https://github.com/gmena83/franzetti-arbitration-fin.git
-cd franzetti-arbitration-fin
+git clone https://github.com/gmena83/raya_opp_finder.git
+cd raya_opp_finder
 npm install
 npm run dev
 ```
