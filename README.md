@@ -1,4 +1,4 @@
-# PAI
+# agent-orchestrator
 
 **Detailed client/AI/design-focused description.**
 
@@ -23,8 +23,8 @@
 
 ## Installation (for development)
 ```bash
-git clone https://github.com/gmena83/PAI.git
-cd PAI
+git clone https://github.com/gmena83/agent-orchestrator.git
+cd agent-orchestrator
 npm install
 npm run dev
 ```
