@@ -1,4 +1,4 @@
-# chop_beta2
+# open-design
 
 **Detailed client/AI/design-focused description.**
 
@@ -23,8 +23,8 @@
 
 ## Installation (for development)
 ```bash
-git clone https://github.com/gmena83/chop_beta2.git
-cd chop_beta2
+git clone https://github.com/gmena83/open-design.git
+cd open-design
 npm install
 npm run dev
 ```
