@@ -1,4 +1,4 @@
-# open-design
+# PAI
 
 **Detailed client/AI/design-focused description.**
 
@@ -23,8 +23,8 @@
 
 ## Installation (for development)
 ```bash
-git clone https://github.com/gmena83/open-design.git
-cd open-design
+git clone https://github.com/gmena83/PAI.git
+cd PAI
 npm install
 npm run dev
 ```
