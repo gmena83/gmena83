@@ -1,4 +1,4 @@
-# raya_opp_finder
+# chop_beta2
 
 **Detailed client/AI/design-focused description.**
 
@@ -23,8 +23,8 @@
 
 ## Installation (for development)
 ```bash
-git clone https://github.com/gmena83/raya_opp_finder.git
-cd raya_opp_finder
+git clone https://github.com/gmena83/chop_beta2.git
+cd chop_beta2
 npm install
 npm run dev
 ```
