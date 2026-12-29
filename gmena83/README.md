@@ -2,7 +2,7 @@
 
 **Original UI Design Engineer & Autonomous AI Agent Architect.**
 
-I create brand-tailored digital experiences that reject generic AI aesthetics in favor of original, modern interfaces. Specialist in local-first AI systems, autonomous agent orchestration, ComfyUI pipelines, and full-stack client delivery for legal (arbitration), healthcare (CHOP ETA mobility programs), architecture, and startup teams.
+I create brand-tailored digital experiences that reject generic AI aesthetics in favor of original, modern interfaces. Specialist in local-first AI systems, autonomous agent orchestration, ComfyUI pipelines, and full-stack client delivery for legal (arbitration), healthcare, architecture, and startup teams.
 
 Strong advocate for purposeful design (see [UI-RESOURCES.md](https://github.com/gmena83/open-design) and open-design principles). All highlighted work below is my own original or heavily customized creations.
 
@@ -18,7 +18,6 @@ Strong advocate for purposeful design (see [UI-RESOURCES.md](https://github.com/
 **Client & Portfolio Projects**
 - **[franzetti-arbitration-fin](https://github.com/gmena83/franzetti-arbitration-fin)** — Professional site for international arbitrator Erica Franzetti. Clean, authoritative design with cases, thought leadership, and contact sections.
 - **[raya_opp_finder](https://github.com/gmena83/raya_opp_finder)** — AI agents that discover, prepare, and submit grant/funding applications for teams.
-- **[chop_beta2](https://github.com/gmena83/chop_beta2)** — Children's Hospital of Philadelphia ETA program site focused on independent mobility training.
 - **[Naces-Vision-Prototype](https://github.com/gmena83/Naces-Vision-Prototype)** & **[2M-Architects-Portfolio](https://github.com/gmena83/2M-Architects-Portfolio)** — Vision prototypes and architectural portfolios.
 
 Lower-priority experimental and duplicate repositories have been cleaned, archived, or given standard documentation so this profile remains focused and professional.
